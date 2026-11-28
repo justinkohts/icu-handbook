@@ -9,7 +9,7 @@ weight: 70
 4. CRBSI
 5. VAP
 6. CAUTI
-7. Systemic fungal infections
+7. Invasive fungal infections
 8. Antibiotic therapy
 
 
