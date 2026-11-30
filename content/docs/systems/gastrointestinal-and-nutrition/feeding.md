@@ -14,13 +14,14 @@ Critical illness produces a hypermetabolic and catabolic response, characterized
 Perform **nutritional assessment** within 24–48 hours of ICU admission, with dietitian involvement and regular reassessment. Consider patients requiring more than 48 hours of ICU care at risk of malnutrition.
 
 ### Energy Requirements
-Energy requirements vary with the severity and phase of critical illness. Indirect calorimetry is unavailable at Waikato Hospital, so a weight-based estimate is used to guide nutritional delivery.
+Energy requirements vary with the severity and phase of critical illness. This can be measured with indirect calorimetry or predicted using a weight-based estimate.
 
 - **Estimated energy requirements:** 20–25 kcal/kg/day (use Adjusted Body Weight for obese patients).
 - Deliver calories incrementally:
   - **Early acute phase (days 1–3):** Hypocaloric feeding, ≤ 70% of estimated requirements.
   - **After day 3:** Progressively advance calorie delivery according to clinical recovery.
-> ⚠️ Account for nonnutritional calories, including propofol and IV dextrose. An infusion of Propofol 1% at 20 mL/h yields ~530 kcal per day, almost equivalent to a Big Mac!
+
+> ⚠️ Account for non-nutritional calories, including propofol and IV dextrose. An infusion of Propofol 1% at 20 mL/h yields ~530 kcal per day, almost equivalent to a Big Mac!
 
 ### Protein Requirements
 Critical illness accelerates skeletal muscle proteolysis, while inflammation and anabolic resistance limit the ability of protein supplementation to prevent muscle wasting.
@@ -37,6 +38,7 @@ Initiate EN within 24–48 hours when oral intake is inadequate and the patient 
 EN can generally continue during mechanical ventilation, prone positioning, ECMO, and stable vasopressor support. However, feeding should be delayed in uncontrolled shock, suspected bowel ischemia, or mechanical bowel obstruction.
 
 #### Feed Intolerance
+- See [feed intolerance](/docs/systems/gastrointestinal-and-nutrition/feed-intolerance.md).
 - Assess for vomiting, abdominal distension, and gastrointestinal dysfunction.
 - Consider prokinetics (metoclopramide or erythromycin).
 - Consider post-pyloric feeding (via NJ tube) for persistent gastric intolerance or high aspiration risk.
@@ -60,27 +62,8 @@ Complications include catheter-related infections, hyperglycemia, hypertriglycer
 Nutrition delivery and tolerance should be regularly reassessed, with particular attention to:
 - **Nutritional goals vs delivery:** Actual calorie and protein delivery compared with prescribed targets, including nonnutritional calories.
 - **Feed (in)tolerance:** Vomiting, abdominal distension, diarrhea, constipation, signs of aspiration.
-- **Metabolic complications:** Blood glucose, phosphate, potassium, magnesium, fluid balance.
+- **Metabolic complications:** Blood glucose, phosphate, potassium, magnesium, fluid balance. See [refeeding syndrome](/docs/systems/gastrointestinal-and-nutrition/refeeding-syndrome.md).
 - **Parenteral nutrition:** Monitor triglycerides, liver function, catheter-related complications.
-
-### Refeeding Syndrome
-Refeeding syndrome is a potentially **life-threatening metabolic complication** following the reintroduction of nutrition in malnourished patients. Carbohydrate intake stimulates insulin secretion, causing intracellular shifts of phosphate, potassium, and magnesium. This results in **hypophosphatemia, hypokalemia, and hypomagnesemia**. Increased thiamine requirements and fluid retention further contribute to metabolic disturbances. 
-
-**Severe cases** may cause arrhythmias, cardiac dysfunction, respiratory muscle weakness, and neurological dysfunction.
-
-**Risk factors:**
-- Prolonged starvation.
-- Significant weight loss.
-- Low BMI.
-- Chronic alcohol use disorder.
-- Pre-existing electrolyte deficiencies.
-
-**Prevention and management:**
-- Administer thiamine before initating feeding.
-- Correct electrolyte deficiencies.
-- Gradual cautious intiation and progression of nutrition (begin at ~10–20 kcal/kg/day in at-risk patients).
-- Monitor phosphate, potassium, and magnesium regularly (q12h for the first 72 hours in high-risk patients).
-- If refeeding syndrome develops, replace electrolytes and temporarily reduce caloric delivery until stabilized.
 
 
 ## Resources

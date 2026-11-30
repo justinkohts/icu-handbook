@@ -78,6 +78,8 @@ If the patient has been anti-coagulated then the heparin should be discontinued 
 - **Assisted end-diastolic pressure** is lower than unassisted end-diastolic pressure by 15 mmHg.
 - **Assisted systolic pressure** is lower than unassisted systolic pressure by 5 mmHg.
 
+![IABP waveform labeled](/images/special-populations/cardiothoracic-surgery/iabp_waveform_label.png)
+
 ![IABP normal](/images/special-populations/cardiothoracic-surgery/iabp_normal.jpg)
 
 
@@ -139,4 +141,4 @@ Blood in the helium tubing suggests **balloon rupture**, risking helium embolism
 - {{< badge content="Key Trial" color="blue" >}} [IABP-SHOCK II (2013):](https://pubmed.ncbi.nlm.nih.gov/24011548/) In patients with acute MI associated cardiogenic shock, IABP did not improve mortality.
 - {{< badge content="Guideline" color="green" >}} [Heart Foundation & CSANZ (2025):](https://pubmed.ncbi.nlm.nih.gov/40180468/) Recommends against the routine insertion of IABP for patients with ACS and cardiogenic shock.
 - {{< badge content="Review" color="purple" >}} [Gillespie et al. (2024):](https://pubmed.ncbi.nlm.nih.gov/39132456/) Review article on IABP physiology and troubleshooting.
-
+- {{< badge content="Document" color="yellow" >}} [Getinge Cardiosave Resources:](https://www.getinge.com/uk/products-and-solutions/cardiovascular-procedures/iabp-counterpulsation/iabp-product-information/) Product information and troubleshooting guides for the Cardioserve IABP.
