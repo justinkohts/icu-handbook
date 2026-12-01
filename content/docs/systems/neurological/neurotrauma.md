@@ -1,3 +1,0 @@
-# Neurotrauma
-
-Split SAH

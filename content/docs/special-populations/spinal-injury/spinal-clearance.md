@@ -28,7 +28,7 @@ The need for ongoing spinal precautions should be reviewed regularly. Prolonged 
 
 Utilize the **ISNCSCI form** (aka 'ASIA scale').
 
-![ISNCSCI ASIA Scale](/images/special-populations/spinal-injury/isncsci-asia.png)
+![ISNCSCI ASIA Scale](/images/special-populations/spinal-injury/isncsci_asia.png)
 
 
 > ⚠️ Document neurological findings before and after significant interventions or transfers where practicable.

@@ -1,8 +1,11 @@
 ---
 title: 🧠 Neurological
-prev: docs/systems
-next: first-page
 weight: 30
 ---
 
-🧠 Neurological
+1. Sedation and analgesia
+2. Delirium
+3. Seizures & Status Epilepticus
+4. Subarachnoid Hemorrhage
+5. 
+Link to neurotrauma/ICP management

@@ -1,2 +1,5 @@
-# Delirium
+---
+title: ­Delirium
+weight: 20
+---
 

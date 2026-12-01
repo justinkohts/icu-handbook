@@ -1,2 +1,6 @@
-# Sedation & Analgesia
+---
+title: ­Sedation & Analgesia
+weight: 10
+---
+
 
