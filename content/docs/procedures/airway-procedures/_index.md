@@ -1,7 +1,8 @@
 ---
-title: Airway procedures
-next: first-page
+title: Airway Procedures & Equipment
 weight: 10
 ---
 
-Airway procedures
+1. Endotracheal Intubation
+2. Maintenance of Endotracheal Tube
+3. Endotracheal Tube Exchange

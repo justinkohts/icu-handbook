@@ -1,8 +1,5 @@
 ---
-title: Procedures folder
-next: first-page
+title: Procedures & Equipment
 weight: 50
 ---
-
-Procedures folder
 
