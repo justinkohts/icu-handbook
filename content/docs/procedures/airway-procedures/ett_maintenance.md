@@ -53,7 +53,7 @@ Broadly speaking, suctioning is indicated when:
 - Increased airway resistance or peak inspiratory pressure (due to secretions).
 - Suspected secretion-related respiratory deterioration.
 
-Suctioning is usually carried out by **closed in-line suctioning**. Ensure **pre-oxygenation** and **appropriate sized suction catheter** is used.
+Suctioning is usually carried out PRN by **closed in-line suctioning**. Ensure **pre-oxygenation** and **appropriate sized suction catheter** is used.
 
 
 ## Resources
