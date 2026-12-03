@@ -1,6 +1,6 @@
 ---
 title: 🎁 Organ Donation
-weight: 70
+weight: 60
 ---
 
 🎁 Organ Donation

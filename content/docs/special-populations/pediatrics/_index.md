@@ -1,8 +1,6 @@
 ---
 title: 🐣 Pediatrics
-prev: docs/systems
-next: first-page
-weight: 50
+weight: 70
 ---
 
 1. Admission & governance (in-house structure)

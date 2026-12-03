@@ -1,6 +1,6 @@
 ---
 title: 🩻 Spinal Injury
-weight: 30
+weight: 40
 ---
 
 

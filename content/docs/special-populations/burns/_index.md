@@ -1,9 +1,8 @@
 ---
 title: 🔥 Burns
-weight: 40
+weight: 50
 ---
 
-🔥 Burns
 
 
 1. Referrals and decision-making
