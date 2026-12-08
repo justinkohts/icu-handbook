@@ -45,7 +45,7 @@ The main samples are sent for the following.
 | **Microbiology (Gram stain, culture, and sensitivities)** | 5 mL in a plain sterile container. If infection is suspected, add 5–10 mL into each aerobic and anaerobic blood culture bottle. |
 | **Cytology** | 25–50 mL in a plain container. |
 | **Cell count and differential** | 2–5 mL in a plain sterile container. |
-| **pH** | 1–2 mL in a heparinized blood gas syringe and can be [processed in a blood gas analyzer](https://acutecaretesting.org/articles/clinical-aspects-of-pleural-fluid-ph#:~:text=12%5D%2E-,PLEURAL%20FLUID%20PH%20MEASUREMENT). |
+| **pH** | 1–2 mL in a heparinized blood gas syringe and can be [processed in the laboratory blood gas analyzer](https://acutecaretesting.org/articles/clinical-aspects-of-pleural-fluid-ph#:~:text=12%5D%2E-,PLEURAL%20FLUID%20PH%20MEASUREMENT). |
 | **Glucose** | 1–2 mL in a fluoride oxalate (grey top) tube. |
 
 Additional investigations may include:

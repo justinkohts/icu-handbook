@@ -8,11 +8,11 @@ weight: 20
 
 1. Handover & Admission (including standard targets/drugs)
 2. Respiratory care & extubation
-3. Escalation triggers
-4. Bleeding, TEG, Transfusion
-5. Hypotension/Shock - CALS, hypovol, pump failure, MI, vasoplegia, coronary spasm
-6. Hypertension
-7. Right ventricular dysfunction
+3. Bleeding
+4. Hypotension/Shock
+5. Hypertension
+6. Right ventricular dysfunction
+7. Post-operative arrhythmias
 8. Pacing
 9. Mechanical support - IABP
-
+10. CALS
