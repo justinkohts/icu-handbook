@@ -44,12 +44,13 @@ Pharmacological agents:
 Post-operative AF is frequently transient, and anticoagulation must balance thromboembolic risk against the increased risk of post-operative bleeding and cardiac tamponade. **Discuss with the cardiac surgical team** before initiating anticoagulation.
 
 Key considerations are:
-- **Isolated CABG:** Aspirin is routinely indicated for graft patency. Anticoagulation for POAF should be individualized based on additional thrombosis risk.
+- **Isolated CABG:** Aspirin is routinely indicated for graft patency. Anticoagulation for post-operative AF should be individualized based on additional thrombosis risk.
 - **Mechanical valves:** Lifelong warfarin is required due to the persistent risk of valve thrombosis.
 - **Bioprosthetic valves:** Thrombogenicity is greatest during the first 3 months, before endothelialization of prosthetic material.
 - **Valve position:** Mitral and tricuspid prostheses are more thrombogenic than aortic prostheses due to lower flow velocities, favoring early post-operative anticoagulation.
 
 
 ## Resources
+- {{< badge content="Guideline" color="green" >}} [STS (2026):](https://pubmed.ncbi.nlm.nih.gov/42009116/) Guidelines describing prevention and treatment of post-operative AF.
 - {{< badge content="Guideline" color="green" >}} [EACTS (2026):](https://pubmed.ncbi.nlm.nih.gov/40884067/) Guidelines describing anticoagulant therapy for atrial fibrillation after CABG.
 - {{< badge content="Systematic Review / Meta-analysis" color="amber" >}} [Ruan et al. (2020):](https://pubmed.ncbi.nlm.nih.gov/31837901/) SR/MA which found that atrial pacing was effective at reducing post-operative AF.
