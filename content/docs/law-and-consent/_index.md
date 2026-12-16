@@ -1,7 +1,6 @@
 ---
 title: Law and Consent folder
-next: first-page
-weight: 70
+weight: 80
 ---
 
 Law and Consent folder
