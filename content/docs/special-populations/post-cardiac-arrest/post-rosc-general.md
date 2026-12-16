@@ -23,7 +23,7 @@ Management focuses on identifying and treating the underlying cause, maintaining
 - **Tidal volumes:** 6–8 mL/kg predicted body weight.
 - **MAP:** > 60–65 mmHg.
 - **Temperature:** ≤ 37.5°C.
-- **Glucose:** 4–10 mmol/L.
+- **Glucose:** 4–11 mmol/L.
 {{< /concept-card >}}
 
 ## Management

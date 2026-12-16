@@ -2,7 +2,7 @@
 title: Facilities, IT, & Medicolegal Support
 params:
   number_headings: false
-weight: 110
+weight: 80
 ---
 
 ## Information Technology

@@ -14,8 +14,16 @@ Stress hyperglycemia is common in critically ill patients, irrespective of preex
 ## Insulin Therapy
 
 ### Route of Insulin Delivery
-A **Variable Rate IV Insulin Infusion (VRIII)** is preferred for the acute management of hyperglycemia in critically ill patients, as it can be titrated according to blood glucose levels.
+#### Variable Rate IV Insulin Infusion (VRIII)
+A VRIII is preferred for the acute management of hyperglycemia in critically ill patients, as it can be titrated according to blood glucose levels.
 
+The usual regime is:
+- **Actrapid** 1 unit/mL (30 units in 30 mL NaCl 0.9%, or 50 units in 50 mL NaCl 0.9%).
+- Rate 0–10 units/h.
+- Some background caloric intake should occur during VRIII.
+- Concurrent K+ supplementation should be considered.
+
+#### Subcutaneous Insulin
 **Subcutaneous insulin** may be used in more clinically stable patients with predictable nutrition intake and insulin requirements.
 
 ### Monitoring
