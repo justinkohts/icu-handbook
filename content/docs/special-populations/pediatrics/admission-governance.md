@@ -11,10 +11,10 @@ Pediatric patients are managed under a **shared model of care** between intensiv
 ## Shared Model of Care with Other Specialty Teams
 
 | Team | Responsibilities |
-|---|---|
-| Primary pediatric specialty (medicine or surgery) | Management of the underlying medical or surgical condition, disease-specific investigations, and definitive treatment. |
-| Intensive care | Critical care management, organ support, physiological stabilization, coordination between different teams. |
-| Pediatric anesthesia | Additional medical and procedural support, particularly in airway management, perioperative care, analgesia, and resuscitation. |
+|:---:|---|
+| **Primary pediatric specialty (medicine or surgery)** | Management of the underlying medical or surgical condition, disease-specific investigations, and definitive treatment. |
+| **Intensive care** | Critical care management, organ support, physiological stabilization, coordination between different teams. |
+| **Pediatric anesthesia** | Additional medical and procedural support, particularly in airway management, perioperative care, analgesia, and resuscitation. |
 
 
 ## Admission Policy

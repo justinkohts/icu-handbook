@@ -32,16 +32,18 @@ Continue the primary survey with frequent reassessment, as edema and physiologic
 ## Fluid Resuscitation
 Due to increased vascular permeability and edema formation, patients with severe burns are prone to hypovolemia and subsequent circulatory shock. Fluid resuscitation is required in **adults with > 20% TBSA** burns and **children with > 10% TBSA** burns.
 
-Use the **modified Parkland formula** to calculate fluid requirements:
+Use the **modified Parkland formula** to calculate fluid requirements. The initial **hourly rate** is:
 
 $$
-\text{Fluid volume (mL)} = 3 × \%\text{TBSA} × \text{Weight (kg)}
+\text{Fluid rate (mL/h)} = \frac{3 × \%\text{TBSA} × \text{Weight (kg)}}{16}
 $$
 
-- Administer **50% in the first 8 hours** (from time of burn injury) and **50% over the following 16 hours**.
+> The above is just the hourly rate of the Modified Parkland formula, i.e. "the hourly rate of 50% in the first 8 hours". Following this, titrate according to the burn resuscitation endpoints, especially urine output.
+
 - Use balanced crystalloid (Hartmann's, Plasmalyte).
-- Children < 16 years require additional glucose-containing maintenance fluid **in addition** to resuscitation fluid. Examples include 5% Dextrose with Plasmalyte, or 5% Dextrose with NaCl 0.9%.
-- Albumin 5% can be considered **after the first 18-24h**, for very large burns, inhalation injury, or large pediatric burns. The Modified Brooke formula describes 0.3–0.5 mL/kg/%TBSA over 24h.
+- **Children < 16 years** require additional glucose-containing maintenance fluid **in addition** to resuscitation fluid. e.g. 5% Dextrose with Plasmalyte, or 5% Dextrose with NaCl 0.9%.
+- **Albumin 5%** can be considered **after the first 18-24h**, for very large burns, inhalation injury, or large pediatric burns.
+  - The Modified Brooke formula describes 0.3–0.5 mL/kg/%TBSA over 24h.
 - Be mindful of fluid creep (excessive volume loading).
 - Monitor for signs of rhabdomyolysis (myoglobinuria is cola/tea-colored urine). A higher urine output target may be required.
 
@@ -51,11 +53,11 @@ $$
 |---|---|
 | **Urine output** | Adults: 0.5 mL/kg/h<br>Children: 0.5–1 mL/kg/h<br>Infants: 1 mL/kg/h |
 | **Mental status** | Follows commands; purposeful, age-appropriate activity |
-| **Heart rate** | Adults: <130 bpm<br>Children: <140 bpm<br>Infants: <160 bpm |
-| **Systolic BP** | Adults: >90 mmHg<br>Children: 70–90 + (2 × age in years) mmHg<br>Infants: 60–70 mmHg |
+| **Heart rate** | Adults: < 130 bpm<br>Children: < 140 bpm<br>Infants: <160 bpm |
+| **Systolic BP** | Adults: > 90 mmHg<br>Children: 70–90 + (2 × age in years) mmHg<br>Infants: 60–70 mmHg |
 | **CVP** | 6–10 mmHg |
-| **SVV** | <13% |
-| **Lactate** | <2 mmol/L |
+| **SVV** | < 13% |
+| **Lactate** | < 2 mmol/L |
 | **Base deficit** | Trend toward zero |
 | **Hematocrit** | Gradual dilution |
 
