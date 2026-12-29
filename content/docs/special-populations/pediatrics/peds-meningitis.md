@@ -28,8 +28,9 @@ Different age groups and pathologies can present with varying features.
 - **Encephalitis:** Altered consciousness or behavior, focal neurological signs, seizures.
 - **Meningococcal disease:** Rapid deterioration, petechiae/purpura, shock ± meningism.
 
-> ⚠️ Absence of meningism or rash does not exclude CNS infection. Bacterial and viral meningitis cannot reliably be distinguished clinically.
-
+{{< callout type="warning" >}}
+Absence of meningism or rash does not exclude CNS infection. Bacterial and viral meningitis cannot reliably be distinguished clinically.
+{{< /callout >}}
 
 ### Investigations
 Consider the following investigations depending on clinical suspicion.
@@ -43,7 +44,9 @@ Consider the following investigations depending on clinical suspicion.
 | **EEG** | Suspected encephalitis or nonconvulsive seizures. |
 
 #### Lumbar Puncture
-> ⚠️ Lumbar puncture is not a priority if the child needs resuscitation. 
+{{< callout type="warning" >}}
+Lumbar puncture is not a priority if the child needs resuscitation. 
+{{< /callout >}}
 
 Perform LP before antibiotics if safe and without delaying treatment. Otherwise perform as soon as clinically safe. **CT head** is not routinely required before LP, and should be done if there are **focal neurological signs**, concern of **space-occupying lesion / cerebral edema**. Note that a normal CT does not exclude raised ICP or establish that LP is safe.
 
@@ -64,7 +67,9 @@ Perform LP before antibiotics if safe and without delaying treatment. Otherwise 
 ## Meningococcal Disease
 **Invasive meningococcal disease** may present as [meningitis only (~20%), bacteremia (~75%) ± septic shock, or a combination of both](https://pubmed.ncbi.nlm.nih.gov/36957984/). Fever with an unexplained nonblanching rash should raise suspicion, particularly in a clinically unwell child. Rapidly progressive petechiae, purpura, or features of shock warrant **immediate empiric antibiotics**. However, petechiae are not specific to meningococcal disease, and a rash may be absent early in the illness.
 
-> ⚠️ Any child with a fever and petechial rash should be assumed to have meningococcal disease until proven otherwise.
+{{< callout type="warning" >}}
+Any child with a fever and petechial rash should be assumed to have meningococcal disease until proven otherwise.
+{{< /callout >}}
 
 **Meningococcal sepsis** can progress rapidly due to an exaggerated inflammatory response, resulting in endothelial injury, capillary leak, and activation of the coagulation cascade. This may lead to profound circulatory shock, disseminated intravascular coagulation (DIC), and purpura fulminans.
 
@@ -123,7 +128,9 @@ Perform LP before antibiotics if safe and without delaying treatment. Otherwise 
 - Give before or with the first antibiotic dose. Do not delay antibiotics.
 - Evidence for reducing hearing loss is strongest for Hib meningitis. Reassess continuation with ID following microbiological results.
 
-> ⚠️ Do not use steroids for infants < 6 weeks of age with presumed bacterial meningitis.
+{{< callout type="warning" >}}
+Do not use steroids for infants < 6 weeks of age with presumed bacterial meningitis.
+{{< /callout >}}
 
 ### Isolation
 **Standard** and **droplet precautions** for the first 24h of therapy for the following.

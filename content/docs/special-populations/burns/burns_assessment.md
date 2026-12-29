@@ -16,8 +16,9 @@ Manage major burns using a **trauma-based approach** and a trauma assessment sho
 | **Disability** | Assess GCS, pupils, and glucose. Consider trauma, hypoxia, or toxic exposure if altered consciousness. Administer analgesia as required. |
 | **Exposure** | Examine burns and associated injuries. Remove clothing/jewelry. Prevent hypothermia (Bair hugger, warm room). |
 
-> ⚠️ Hypotension immediately after a burn is not necessarily caused by burn shock. Assess for hemorrhagic shock and other causes of circulatory shock.
-
+{{< callout type="warning" >}}
+Hypotension immediately after a burn is not necessarily caused by burn shock. Assess for hemorrhagic shock and other causes of circulatory shock.
+{{< /callout >}}
 
 ## Burns Wound Assessment
 ### History

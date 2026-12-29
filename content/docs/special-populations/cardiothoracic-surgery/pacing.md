@@ -66,7 +66,9 @@ Pacing function should be assessed on admission, once per shift, and following d
 - **Equipment:** check pacing settings, battery, connections, and wire integrity.
 - **Imaging:** consider CXR for suspected wire displacement and echocardiography for unexplained pacing dysfunction or hemodynamic deterioration.
 
-> ⚠️ If reliable pacing cannot be maintained, arrange alternative pacing (transcutaneous or transvenous). **Asynchronous pacing (e.g. DOO)** can be used as a temporary emergency measure
+{{< callout type="warning" >}}
+If reliable pacing cannot be maintained, arrange alternative pacing (transcutaneous or transvenous). **Asynchronous pacing (e.g. DOO)** can be used as a temporary emergency measure
+{{< /callout >}}
 
 ### Output Problems
 
@@ -97,7 +99,9 @@ If conventional troubleshooting fails, the following **temporary measures** may 
 | Equipment and pacing wires | <ul><li>Wire displacement or deterioration.</li><li>Poor electrode-myocardial contact.</li><li>Loose connections or damaged cables.</li></ul> | <ul><li>Check connections, cables, and wire integrity.</li><li>Replace cables if necessary.</li><li>Consider imaging (e.g. CXR) if wire displacement is suspected.</li><li>Consider echocardiography to assess for pericardial effusion or tamponade.</li></ul> |
 | Physiological | <ul><li>Myocardial edema, inflammation, or fibrosis.</li><li>Myocardial ischemia.</li><li>Hyperkalemia, hypoxia, acidemia, or hypothermia.</li></ul> | <ul><li>Correct reversible physiological abnormalities.</li></ul> |
 
-> ⚠️ Intermittent failure to capture can occur because capture thresholds fluctuate throughout the respiratory cycle, particularly when the programmed output is close to the capture threshold.
+{{< callout type="warning" >}}
+Intermittent failure to capture can occur because capture thresholds fluctuate throughout the respiratory cycle, particularly when the programmed output is close to the capture threshold.
+{{< /callout >}}
 
 ### Sensing Problems
 
@@ -142,7 +146,9 @@ This could be due to inadvertent programming, tracking of a rapid atrial rhythm,
 - Transition to backup pacing or consider permanent pacing if conduction abnormalities persist.
 - Review coagulation and antithrombotic therapy before wire removal (note this is usually done on the ward).
 
-> ⚠️ Unexplained hypotension following wire removal should prompt urgent assessment for cardiac tamponade.
+{{< callout type="warning" >}}
+Unexplained hypotension following wire removal should prompt urgent assessment for cardiac tamponade.
+{{< /callout >}}
 
 ## Complications
 - **Pacing malfunction:** failure to pace, capture, or sense.

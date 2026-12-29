@@ -18,8 +18,9 @@ Consider **early intubation** for:
 - Extensive deep facial/neck burns or major burns with anticipated progressive edema.
 - Major burns requiring prolonged transfer where airway deterioration may occur without appropriate airway expertise.
 
-> ⚠️ These cases should be considered a **potentially difficult intubation**. Prepare for difficult intubation, consult senior support (Duty Intensivist, Anesthetist) early.
-
+{{< callout type="warning" >}}
+These cases should be considered a **potentially difficult intubation**. Prepare for difficult intubation, consult senior support (Duty Intensivist, Anesthetist) early.
+{{< /callout >}}
 
 ## Specific Airway Management Considerations
 - **Progressive edema:** airway swelling may worsen over the first 24–48 hours, especially during fluid resuscitation.

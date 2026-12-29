@@ -11,7 +11,9 @@ weight: 40
 - Refractory hypoxemia.
 - Intracardiac right-to-left shunting.
 
-> ⚠️ Increased pulmonary blood flow from pulmonary vasodilators may precipitate pulmonary edema in patients with significant LV dysfunction or elevated left atrial pressure.
+{{< callout type="warning" >}}
+Increased pulmonary blood flow from pulmonary vasodilators may precipitate pulmonary edema in patients with significant LV dysfunction or elevated left atrial pressure.
+{{< /callout >}}
 
 
 ## Inhaled Nitric Oxide (iNO)

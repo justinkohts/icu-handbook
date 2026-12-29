@@ -21,7 +21,9 @@ Cardiac arrest following cardiac surgery is typically recognized through continu
 - **Pulse oximetry:** Loss of plethysmographic waveform.
 - **Capnography:** Abrupt reduction in ETCO₂ in mechanically ventilated patients.
 
-> ⚠️ Synthesize the information derived from monitoring and clinical assessment to diagnose and call a cardiac arrest.
+{{< callout type="warning" >}}
+Synthesize the information derived from monitoring and clinical assessment to diagnose and call a cardiac arrest.
+{{< /callout >}}
 
 ## Initial Management
 Chest compressions may be deferred for 1 min while attempting rhythm-specific interventions.
@@ -68,8 +70,9 @@ Perform emergency resternotomy and internal resuscitation.
   - Bilateral chest expansion, lung sounds (for tension pneumothorax).
 - Confirm ETT position using waveform capnography (EtCO₂).
 
-> ⚠️ Do not delay resternotomy for intubation.
-
+{{< callout type="warning" >}}
+Do not delay resternotomy for intubation.
+{{< /callout >}}
 
 ### Defibrillator & Pacing
 Apply defibrillator pads and manage defibrillator.

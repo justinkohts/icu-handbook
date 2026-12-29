@@ -23,7 +23,9 @@ There are two principal insertion techniques:
 
 **Large-bore chest drains (≥ 20 Fr)** should be considered in patients with substantial air leaks, pneumothorax associated with mechanical ventilation, acute traumatic hemothorax with hemodynamic instability, or recurrent drain obstruction.
 
-> ⚠️ Small-bore drains may also be appropriate for traumatic hemothorax in selected hemodynamically stable patients.
+{{< callout type="warning" >}}
+Small-bore drains may also be appropriate for traumatic hemothorax in selected hemodynamically stable patients.
+{{< /callout >}}
 
 ## Procedure
 ### Preparation
@@ -47,7 +49,9 @@ The preferred insertion site is within the **triangle of safety**.
 
 ![Triangle of safety](/images/procedures/thoracic-procedures/triangle_safety.png)
 
-> ⚠️ Importantly, needle or forceps should traverse on the superior portion of the ribs to avoid damage to the neurovascular bundle.
+{{< callout type="warning" >}}
+Importantly, needle or forceps should traverse on the superior portion of the ribs to avoid damage to the neurovascular bundle.
+{{< /callout >}}
 
 ### Insertion Technique
 {{< concept-cards >}}
@@ -86,8 +90,9 @@ The preferred insertion site is within the **triangle of safety**.
 - Keep the drainage system upright and below chest level.
 - Ensure adequate analgesia.
 
-> ⚠️ Routine suction is generally not recommended. Consider low-pressure suction (-10 to -20 cmH₂O) for persistent pneumothorax or failure of lung re-expansion.
-
+{{< callout type="warning" >}}
+Routine suction is generally not recommended. Consider low-pressure suction (-10 to -20 cmH₂O) for persistent pneumothorax or failure of lung re-expansion.
+{{< /callout >}}
 
 ## Troubleshooting
 

@@ -3,8 +3,6 @@ title: Traumatic Brain Injury (Paeds)
 weight: 100
 ---
 
-INCOMPLETE
-
 ## Overview
 Severe TBI is defined by a GCS of ≤ 8 following initial resuscitation. Management focuses on identifying **surgically correctable injuries** and **preventing secondary brain injury** from hypoxemia, hypotension, intracranial hypertension, seizures, and metabolic disturbances.
 
@@ -90,7 +88,9 @@ Like in the adult population, raised ICP management in pediatric patients employ
 ## Cervical Spine Injury
 **C-spine precautions** should be maintained until formal clearance, ensuring neutral alignment and unobstructed cerebral venous drainage. Severe TBI warrants **CT cervical spine**. A normal CT does not exclude ligamentous or spinal cord injury, particularly in younger children. **Consider MRI cervical spine** if clinical clearance is not possible, ligamentous injury is suspected, or neurological deficits remain unexplained. Discuss clearance with the Spinal team.
 
-> ⚠️ A normal CT cervical spine does not exclude ligamentous or spinal cord injury.
+{{< callout type="warning" >}}
+A normal CT cervical spine does not exclude ligamentous or spinal cord injury.
+{{< /callout >}}
 
 ## Blunt Cerebrovascular Injury (BCVI)
 Consider **CT angiography of the head and neck** in patients with high-risk injury patterns:

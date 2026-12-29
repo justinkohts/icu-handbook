@@ -21,17 +21,20 @@ Broadly speaking, a diagnostic strategy might involve:
 3. **Urinalysis ± culture.** If negative urinalysis, CAUTI will be unlikely. If positive, culture urine from a fresh catheter. 
 4. **Interpret culture results.** A pathogenic bacteria with >100,000 CFU/mL is considered positive for CAUTI, if no alternative diagnosis is made by this time.
 
-> ⚠️ Maintain a higher index of suspicion and a lower threshold for empiric treatment of suspected CAUTI in patients with:
-> - Sepsis with no alternative source.
-> - Significant immunosuppression.
-> - Recent urological instrumentation, urinary tract obstruction, or structural urinary tract abnormalities.
-
+{{< callout type="warning" >}}
+Maintain a higher index of suspicion and a lower threshold for empiric treatment of suspected CAUTI in patients with:
+- Sepsis with no alternative source.
+- Significant immunosuppression.
+- Recent urological instrumentation, urinary tract obstruction, or structural urinary tract abnormalities.
+{{< /callout >}}
 
 ## Management
 **Source control** should be achieved through catheter removal/replacement if ongoing catheterization is required and the catheter has been present for > 14 days.
 
 **Empiric antimicrobial therapy** should be guided by severity of illness, previous microbiology, and local resistance patterns. 
-> ⚠️Importantly, **pyelonephritis** necessitates broad spectrum antibiotics e.g. ceftriaxone + gentamicin.
+{{< callout type="warning" >}}
+Importantly, **pyelonephritis** necessitates broad spectrum antibiotics e.g. ceftriaxone + gentamicin.
+{{< /callout >}}
 
 Antimicrobial options include:
 - **Nitrofurantoin** 100 mg PO, q12h, for 5 days.

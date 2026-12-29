@@ -73,8 +73,9 @@ Abnormal movements following cardiac arrest may be difficult to differentiate cl
 | **Myoclonus** | <ul><li>Sudden, brief, shock-like involuntary muscle contractions.</li><li>May be focal, multifocal, or generalized, spontaneous or stimulus-induced.</li><li>May be epileptic (e.g. malignant EEG pattern) or nonepileptic (e.g. Lance-Adams syndrome).</li></ul> | <ul><li>EEG assessment.</li><li>Antiepileptic therapy if electrographic correlate, or if unsure.</li></ul> |
 | **Shivering** | <ul><li>Fine, repetitive, oscillatory muscle contractions</li><li>Often involving the jaw, neck, and trunk.</li><li>Common during active temperature control.</li></ul> | <ul><li>[As above.](/docs/special-populations/post-cardiac-arrest/post-rosc-general/#temperature-control)</li><li>Paracetamol, analgosedation, skin counterwarming, ± neuromuscular blockade. |
 
-> ⚠️ **Clinical features alone cannot reliably differentiate these movements.** If seizures are strongly suspected, start empiric antiepileptics while arranging EEG assessment. Neuromuscular blockade may mask clinical seizures without suppressing electrographic seizure activity.
-
+{{< callout type="warning" >}}
+**Clinical features alone cannot reliably differentiate these movements.** If seizures are strongly suspected, start empiric antiepileptics while arranging EEG assessment. Neuromuscular blockade may mask clinical seizures without suppressing electrographic seizure activity.
+{{< /callout >}}
 
 ## Resources
 - {{< badge content="Guideline" color="green" >}} [ERC/ESICM guidelines (2025):](https://pubmed.ncbi.nlm.nih.gov/41123621/) Guidelines on post-resuscitation care. Outlines physiological homeostasis as well as neuroprognostication.

@@ -35,8 +35,9 @@ CRBSI should be suspected in any patient with a CVL present for > 48 h who devel
 - Altered mental status
 - Positive blood culture with likely organism and no other likely source of infection 
 
-> ⚠️ Absence of local inflammation does not exclude CRBSI.
-
+{{< callout type="warning" >}}
+Absence of local inflammation does not exclude CRBSI.
+{{< /callout >}}
 
 ## Diagnosis
 - **Obtain ≥2 blood culture sets** before antibiotics, ideally paired peripheral and catheter samples collected simultaneously with equivalent blood volumes. Label sampling sites and consider culturing individual lumens of multilumen catheters.

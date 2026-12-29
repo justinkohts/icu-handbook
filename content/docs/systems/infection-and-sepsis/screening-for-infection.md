@@ -17,8 +17,9 @@ An infection screen aims to identify the **source** of infection and **causative
 - Peripheral venipuncture preferred.
 - If catether-related bloodstream infection is suspected, obtain paired peripheral and line cultures with appropriate labeling.
 - **Differential time to positivity** ≥ 2 hours (line cultures positive earlier) may aid discrimination between catheter-related infection or bloodstream infection.
-> ⚠️ Avoid unnecessary repeat blood cultures, except when clearance must be documented, e.g. S. aureus bacteremia or persistent/endovascular infection.
-
+{{< callout type="warning" >}}
+Avoid unnecessary repeat blood cultures, except when clearance must be documented, e.g. S. aureus bacteremia or persistent/endovascular infection.
+{{< /callout >}}
 
 ## Urine Microscopy and Cultures
 Catheter-associated bacteriuria and pyuria are common in ICU patients and do not necessarily indicate infection.

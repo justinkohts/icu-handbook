@@ -14,7 +14,10 @@ The **Difficult Airway Society (DAS)** recommends the **scalpel–bougie–tube 
   - Inadequate oxygenation despite optimized supraglottic airway and face mask ventilation.
 - Critical upper airway obstruction where conventional airway access is impossible.
 
-> ⚠️ Once CICO is established, declare the emergency and proceed immediately to eFONA. Do not wait for profound desaturation or cardiac arrest.
+{{< callout type="warning" >}}
+Once CICO is established, declare the emergency and proceed immediately to eFONA. Do not wait for profound desaturation or cardiac arrest.
+{{< /callout >}}
+
 
 ## Preparation
 ### Equipment

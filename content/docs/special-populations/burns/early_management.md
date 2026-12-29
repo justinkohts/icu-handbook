@@ -13,7 +13,9 @@ weight: 30
 - **Wound covering:** loosely apply cling film lengthwise as a temporary dressing. Avoid circumferential wrapping.
 - **Tetanus prophylaxis.**
 
-> ⚠️ **Chemical burns** require copious irrigation for > 30 mins. **Electrical burns** require consideration of potential compartment syndrome, cardiac dysrhythmias, muscle necrosis, and multi-organ involvement.
+{{< callout type="warning" >}}
+**Chemical burns** require copious irrigation for > 30 mins. **Electrical burns** require consideration of potential compartment syndrome, cardiac dysrhythmias, muscle necrosis, and multi-organ involvement.
+{{< /callout >}}
 
 ## Initial Stabilization
 Continue the primary survey with frequent reassessment, as edema and physiological disturbances may evolve.
@@ -26,8 +28,9 @@ Continue the primary survey with frequent reassessment, as edema and physiologic
 | **Disability** | Assess GCS, pupils, and glucose. Consider trauma, hypoxia, or toxic exposure if altered consciousness. Administer analgesia as required. |
 | **Exposure** | Examine burns and associated injuries. Remove clothing/jewelry. Prevent hypothermia (Bair hugger, warm room). |
 
-> ⚠️ Opioids in large quantities may be required for analgesia.
-
+{{< callout type="warning" >}}
+Opioids in large quantities may be required for analgesia.
+{{< /callout >}}
 
 ## Fluid Resuscitation
 Due to increased vascular permeability and edema formation, patients with severe burns are prone to hypovolemia and subsequent circulatory shock. Fluid resuscitation is required in **adults with > 20% TBSA** burns and **children with > 10% TBSA** burns.

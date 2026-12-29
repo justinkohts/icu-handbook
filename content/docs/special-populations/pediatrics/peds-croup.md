@@ -50,7 +50,9 @@ Croup is a clinical diagnosis. Routine blood tests, respiratory viral testing, a
   - Allow the child to adopt their preferred position.
 - Administer supplemental oxygen if hypoxemic or if severe obstruction. Use the best tolerated method.
 
-> ⚠️ Minimize distress and the risk of precipitating airway obstruction by avoiding unnecessary airway examination, instrumentation, IV cannulation, and transfers for investigations.
+{{< callout type="warning" >}}
+Minimize distress and the risk of precipitating airway obstruction by avoiding unnecessary airway examination, instrumentation, IV cannulation, and transfers for investigations.
+{{< /callout >}}
 
 ### Pharmacological Management
 | Drug | Dose | Clinical considerations |

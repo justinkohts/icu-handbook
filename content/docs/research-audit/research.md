@@ -6,14 +6,20 @@ weight: 30
 ---
 
 ## Overview of Activities
-The research committee meets monthly to discuss ongoing issues regarding research, assess validity of proposed projects and managing funding of studies appropriately.
+The Research Committee meets monthly to oversee research activities, review proposed projects for scientific merit and feasibility, address ongoing research-related issues, and oversee the allocation of research funding.
 
-Members of the medical and nursing staff are encouraged to become involved in research during their stay in the unit. **Registrars** are expected to be aware of active studies in the unit, and **obtaining consent** for studies are part of their responsibility within the unit. Information on active studies can be obtained from the respective Principal Investigators or the Research Coordinators, and the **Critical Care Clinical Trials and Data Handbook (located in the MS Teams folder)**.
+Medical and nursing staff are encouraged to participate in research during their time in the unit. Waikato ICU participates in national and international clinical trials, including those coordinated by [MRINZ](https://www.mrinz.ac.nz/) and [ANZICS](https://www.anzics.org/). 
 
-Research within the ICU falls into 3 categories:
-- **'In House':** Research that originates, and is conducted by staff within the unit.
-- **Contract research:** Research conducted and funded by drug companies.
-- **ANZICS Clinical Trials Group (CTG) trials:** these should be of particular interest to trainees.
+Information on active studies can be obtained from the respective Principal Investigators, Research Coordinators, and the **Critical Care Clinical Trials and Data Handbook (located in the MS Teams folder)**. Research updates can be found on the Research Board located outside the handover room.
+
+{{< callout type="info" >}}
+Registrars are expected to:
+- **Familiarize** themselves with active studies within the unit.
+- **Assist with screening patients** for study eligibility.
+- **Introduce relevant studies** to eligible patients and their whānau, and facilitate discussions with the research team.
+- **Assist with recruitment** and obtain informed consent where appropriate, in accordance with study-specific protocols and delegated responsibilities.
+- **Include on the admission and discharge paperwork** the studies a patient participated in.
+{{< /callout >}}
 
 
 ## Personnel
@@ -28,4 +34,6 @@ Waikato Critical Care Research Coordinators:
 - **Jenny Karp**
 - **Fiona Gray**
 
-These members can be contacted on their internal emails.
+Contact the research team at DL-CriticalCareResearchWaikato@TeWhatuOra.govt.nz
+
+Alternatively, these members can be contacted on their internal emails.

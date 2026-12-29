@@ -13,7 +13,9 @@ RV dysfunction can initiate a [vicious cycle of hemodynamic deterioration](/imag
 - Systemic hypotension and elevated RV pressures compromise RV coronary perfusion, resulting in myocardial ischemia and further deterioration in RV contractility.
 - Elevated systemic venous pressures contribute to venous congestion, reduced organ perfusion, and end-organ dysfunction.
 
-> ⚠️ RV failure **may occur without significant pulmonary hypertension** if the RV is unable to generate adequate pulmonary artery pressure.
+{{< callout type="warning" >}}
+RV failure **may occur without significant pulmonary hypertension** if the RV is unable to generate adequate pulmonary artery pressure.
+{{< /callout >}}
 
 This page broadly discusses RV dysfunction with a slight focus on the cardiac surgery population. However, the management principles are similar.
 
@@ -60,7 +62,9 @@ Specific causes of RV dysfunction following cardiac surgery include:
 | **RV global systolic function** | <ul><li>FAC < 35%.</li></ul> |
 | **Other 2D findings** | <ul><li>Septal flattening (D-sign).</li><li>RV regional wall motion abnormalities.</li><li>IVC dilation with reduced respiratory variation.</li></ul> |
 
-> ⚠️ [TAPSE is frequently reduced following cardiac surgery](https://pubmed.ncbi.nlm.nih.gov/37875236/) and thus may be [unreliable especially on its own](https://pubmed.ncbi.nlm.nih.gov/29229260/). Other measures of RV function should be integrated to understand its function in this population.
+{{< callout type="warning" >}}
+[TAPSE is frequently reduced following cardiac surgery](https://pubmed.ncbi.nlm.nih.gov/37875236/) and thus may be [unreliable especially on its own](https://pubmed.ncbi.nlm.nih.gov/29229260/). Other measures of RV function should be integrated to understand its function in this population.
+{{< /callout >}}
 
 ### Invasive Hemodynamic Assessment
 A **pulmonary artery catheter** may assist in assessing severe or refractory RV failure. Various parameters can be measured or derived.

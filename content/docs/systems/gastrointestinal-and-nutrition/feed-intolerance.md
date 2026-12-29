@@ -29,7 +29,9 @@ Withhold enteral feeding and investigate if bowel ischemia, mechanical obstructi
 Management involves correcting reversible contributing factors, optimizing enteral feeding, and prokinetic therapy or alternative feeding routes where necessary.
 
 ### Prokinetic Agents
-> ⚠️ Confirm with Surgical team before starting prokinetics in patients who have had primary anastomoses.
+{{< callout type="warning" >}}
+Confirm with Surgical team before starting prokinetics in patients who have had primary anastomoses.
+{{< /callout >}}
 
 #### Metoclopramide
 - **Dose:** 10 mg IV, q6–8h.

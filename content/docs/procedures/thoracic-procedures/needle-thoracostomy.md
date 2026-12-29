@@ -6,7 +6,9 @@ weight: 10
 ## Overview
 **Needle thoracostomy** (needle decompression) is an emergency procedure used to decompress and temporize a tension pneumothorax. Definitive management requires intercostal drain (aka chest drain).
 
-> ⚠️ Finger thoracostomy is generally preferred in the trauma setting especially traumatic cardiac arrest ([ANZCOR](https://www.anzcor.org/home/adult-advanced-life-support/guideline-11-10-1-management-of-cardiac-arrest-due-to-trauma#:~:text=Chest%20Decompression)).
+{{< callout type="warning" >}}
+Finger thoracostomy is generally preferred in the trauma setting especially traumatic cardiac arrest ([ANZCOR](https://www.anzcor.org/home/adult-advanced-life-support/guideline-11-10-1-management-of-cardiac-arrest-due-to-trauma#:~:text=Chest%20Decompression)).
+{{< /callout >}}
 
 ## Indications
 - Tension pneumothorax, i.e. pneumothorax with hemodynamic instability or severe respiratory compromise.
@@ -42,7 +44,9 @@ weight: 10
 - Injury to cardiopulmonary, vascular, or other visceral structures.
 - Infection.
 
-> ⚠️ Needle decompression has a high failure rate of 30–50%, due to inadequate catheter length, malposition, kinking, obstruction, or dislodgment.
+{{< callout type="warning" >}}
+Needle decompression has a high failure rate of 30–50%, due to inadequate catheter length, malposition, kinking, obstruction, or dislodgment.
+{{< /callout >}}
 
 ## Resources
 - {{< badge content="Systematic Review" color="amber" >}} [Roberts et al. (2015):](https://pubmed.ncbi.nlm.nih.gov/25563887/) Systematic review examining the clinical features of tension pneumothorax. Also discusses differences between spontaneously ventilating vs mechanically ventilated patients.

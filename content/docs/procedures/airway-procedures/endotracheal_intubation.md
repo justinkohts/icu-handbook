@@ -6,8 +6,9 @@ weight: 10
 ## Overview
 Endotracheal intubation is a high risk but life-saving procedure often performed in non-ideal circumstances with patients who are haemodynamically unstable and limited physiological reserve.
 
-⚠️ Always call for assistance, which may include the Duty Anaesthetist or more experienced colleagues.
-
+{{< callout type="warning" >}}
+Always call for assistance, which may include the Duty Anaesthetist or more experienced colleagues.
+{{< /callout >}}
 
 ## Indications
 - Airway protection 
@@ -79,8 +80,9 @@ Endotracheal intubation is a high risk but life-saving procedure often performed
   - Is there a significant aspiration risk? (UGIB, pregnancy, obesity)
   - Do I need an arterial line prior to intubation?
   
-  
-⚠️ Be aware of **tachypnea in the context of metabolic acidosis** e.g. DKA or salicylate poisoning. Removal of the respiratory drive by intubation will likely result in post-induction arrest.
+{{< callout type="warning" >}}
+Be aware of **tachypnea in the context of metabolic acidosis** e.g. DKA or salicylate poisoning. Removal of the respiratory drive by intubation will likely result in post-induction arrest.
+{{< /callout >}}
   
 
 ### Patient preparation
@@ -147,7 +149,9 @@ Other important roles include:
 - Situational awareness (e.g. monitor vital signs, timekeeper)
 
 
-⚠️ Note: **Cricoid pressure (CP)** should be *considered*  in all emergency situations and should be applied at the commencement of induction. CP may distort the larynx and make airway control difficult. If this is the case, remove the cricoid pressure and optimize the positioning to facilitate intubation of the trachea. CP is controversial.
+{{< callout type="warning" >}}
+**Cricoid pressure (CP)** should be *considered*  in all emergency situations and should be applied at the commencement of induction. CP may distort the larynx and make airway control difficult. If this is the case, remove the cricoid pressure and optimize the positioning to facilitate intubation of the trachea. CP is controversial.
+{{< /callout >}}
 
 ## Drug selection
 The patient's physiological state will determine the choice of intubation medications. Drug selection is guided by several key criteria:

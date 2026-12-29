@@ -12,7 +12,9 @@ When reviewing post-operative bleeding, assess:
 - Hematology: FBC, INR, aPTT, fibrinogen.
 - Viscoelastic testing: TEG.
 
-> ⚠️ Low chest drain output does not exclude significant bleeding. Consider drain obstruction, retained intrathoracic blood, and cardiac tamponade.
+{{< callout type="warning" >}}
+Low chest drain output does not exclude significant bleeding. Consider drain obstruction, retained intrathoracic blood, and cardiac tamponade.
+{{< /callout >}}
 
 ## Indications for Cardiothoracic Surgical Review
 
@@ -24,7 +26,9 @@ When reviewing post-operative bleeding, assess:
 - Unexplained reduction in Hb or ongoing transfusion requirements.
 - Suspected cardiac tamponade.
 
-> ⚠️ Ensure the ICU SMO has also been informed.
+{{< callout type="warning" >}}
+Ensure the ICU SMO has also been informed.
+{{< /callout >}}
 
 ## Management
 ### General Management
@@ -43,7 +47,9 @@ TEG is an important point-of-care tool to assess whole blood clotting function.
 
 ![TEG cardiac surgery ICU](/images/systems/hematology-and-coagulation/teg_algorithm_cardiac_ICU.png)
 
-> ⚠️ Desmopressin (DDAVP) may be considered in select patients with platelet dysfunction.
+{{< callout type="warning" >}}
+Desmopressin (DDAVP) may be considered in select patients with platelet dysfunction.
+{{< /callout >}}
 
 #### Laboratory Coagulation Studies
 Laboratory coagulation studies may also be used to identify and guide correction of specific coagulation abnormalities in actively bleeding patients.
@@ -67,7 +73,9 @@ Laboratory coagulation studies may also be used to identify and guide correction
 - **Urgent surgical re-exploration** should be considered in patients with significant ongoing bleeding, hemodynamic instability, or suspected cardiac tamponade.
 - **Persistent bleeding** despite 2 hours of appropriate management requires SMO-to-SMO discussion and a definitive management plan.
 
-> ⚠️ Do not delay urgent surgical re-exploration while attempting to correct coagulopathy in an unstable patient.
+{{< callout type="warning" >}}
+Do not delay urgent surgical re-exploration while attempting to correct coagulopathy in an unstable patient.
+{{< /callout >}}
 
 ## Resources
 - {{< badge content="Guideline" color="green" >}} [EACTS/EACTAIC/EBCP guideline (2025):](https://pubmed.ncbi.nlm.nih.gov/39385500/) Outlines transfusion and blood product administration related to cardiac surgery.

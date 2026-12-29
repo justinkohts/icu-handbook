@@ -17,7 +17,9 @@ VTE prophylaxis is recommended for most critically ill patients due to increased
   - Heparin 5000 units subcut q8–12h.
   - Alternative in severe renal impairment or when shorter anticoagulant duration is desirable.
 
-> ⚠️ Contraindications include platelets < 50 × 10⁹/L, active bleeding, active HIT, significant coagulopathy with high bleeding risk, severe renal impairment.
+{{< callout type="warning" >}}
+Contraindications include platelets < 50 × 10⁹/L, active bleeding, active HIT, significant coagulopathy with high bleeding risk, severe renal impairment.
+{{< /callout >}}
 
 ### Mechanical
 - **Sequential Compression Device (SCD):** 
@@ -39,7 +41,9 @@ VTE prophylaxis is recommended for most critically ill patients due to increased
 | **Spontaneous intracerebral hemorrhage** | SCD initially → LMWH when safe | Consider pharmacologic prophylaxis at 24–48 h if hemorrhage is stable, following neurosurgical discussion. |
 | **Pelvic fractures / major trauma** | LMWH preferred; SCD if contraindicated | Initiate LMWH as early as safely possible once hemorrhage is controlled, often within 24–48 h |
 
-> ⚠️ Routine prophylactic insertion of IVC filters are not recommended. Consider a retrievable filter in selected patients with established proximal DVT or PE when therapeutic anticoagulation is contraindicated.
+{{< callout type="warning" >}}
+Routine prophylactic insertion of IVC filters are not recommended. Consider a retrievable filter in selected patients with established proximal DVT or PE when therapeutic anticoagulation is contraindicated.
+{{< /callout >}}
 
 ## Resources
 - {{< badge content="Guideline" color="green" >}} [ACS guidelines on TBI (2024):](https://www.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) Recommends VTE prophylaxis within 24–48 h if hemorrhage is stable.

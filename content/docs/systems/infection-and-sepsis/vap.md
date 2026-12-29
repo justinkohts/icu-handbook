@@ -18,8 +18,9 @@ VAP typically results from microaspiration of colonized oropharyngeal secretions
 - **Gram-negative:** Pseudomonas, Enterobacteriaceae (Klebsiella, Enterobacter, E. coli), and Acinetobacter.
 - **Gram-positive:** Staphylococcus aureus (MSSA and MRSA).
 
-> ⚠️ Fungal VAP is uncommon. Respiratory isolation of Candida sp. almost always represents colonization.
-
+{{< callout type="warning" >}}
+Fungal VAP is uncommon. Respiratory isolation of Candida sp. almost always represents colonization.
+{{< /callout >}}
 
 ## Diagnosis
 Diagnosis remains challenging due to the [lack of a universally accepted diagnostic standard](https://pubmed.ncbi.nlm.nih.gov/38956655/) and difficulty distinguishing infection from airway colonization. Thus, the diagnosis of VAP requires the integration of clinical, radiological, and microbiological evidence.
@@ -49,7 +50,9 @@ Diagnosis remains challenging due to the [lack of a universally accepted diagnos
 {{< /concept-card >}}
 
 {{< concept-card title="Microbiological Evidence" >}}
-> ⚠️ Obtain microbiological samples before antimicrobial therapy where feasible, without delaying treatment.
+{{< callout type="warning" >}}
+Obtain microbiological samples before antimicrobial therapy where feasible, without delaying treatment.
+{{< /callout >}}
 
 - **Respiratory samples** e.g. endotracheal aspirate, bronchial washings, or bronchoalveolar lavage.
 - **Blood cultures.**

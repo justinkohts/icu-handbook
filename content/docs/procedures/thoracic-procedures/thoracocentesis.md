@@ -28,7 +28,9 @@ weight: 30
 5. Aspirate fluid slowly using a syringe or gravity drainage.
 6. Collect appropriate specimens, remove the needle/catheter, then apply a dressing.
 
-> ⚠️ Generally, limit therapeutic aspiration to 1.5 L per procedure to reduce the risk of re-expansion pulmonary edema. Stop earlier if chest pain, chest tightness, persistent coughing, breathlessness, or physiological deterioration occurs.
+{{< callout type="warning" >}}
+Generally, limit therapeutic aspiration to 1.5 L per procedure to reduce the risk of re-expansion pulmonary edema. Stop earlier if chest pain, chest tightness, persistent coughing, breathlessness, or physiological deterioration occurs.
+{{< /callout >}}
 
 ### Post-Procedure
 - Reassess respiratory and hemodynamic status.
@@ -84,7 +86,9 @@ An effusion is an **exudate** if ≥ 1 of the following criteria are met:
 | **Microbiology** | Positive Gram stain or bacterial culture | Pleural infection |
 | **Cytology** | Malignant cells | Malignant pleural effusion |
 
-> ⚠️ Predominant cell type, while rarely diagnostic, may help contribute to the clinical picture in unclear etiology.
+{{< callout type="warning" >}}
+Predominant cell type, while rarely diagnostic, may help contribute to the clinical picture in unclear etiology.
+{{< /callout >}}
 
 ## Complications
 - Pain and bleeding.

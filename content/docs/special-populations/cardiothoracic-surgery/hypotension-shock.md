@@ -68,7 +68,9 @@ Suspect **myocardial ischemia** in:
 
 Urgent **cardiac surgical review** is required. Coronary angiography, coronary intervention, or surgical re-exploration may be required.
 
-> ⚠️ Coronary vasospasm is uncommon but is potentially life-threatening. Arterial grafts are more prone to vasospasm. This can be confirmed on angiography.
+{{< callout type="warning" >}}
+Coronary vasospasm is uncommon but is potentially life-threatening. Arterial grafts are more prone to vasospasm. This can be confirmed on angiography.
+{{< /callout >}}
 
 ### Vasoplegia
 Postoperative vasoplegia results from **pathological vasodilation** associated with the systemic inflammatory response to cardiac surgery and CPB. 

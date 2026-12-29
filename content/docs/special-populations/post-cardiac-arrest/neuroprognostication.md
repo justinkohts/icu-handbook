@@ -25,8 +25,9 @@ Serial neurological examination involves:
 - Corneal reflexes.
 - Presence and characteristics of myoclonus.
 
-> ⚠️ **Status myoclonus** describes continuous, generalized myoclonus lasting ≥ 30 minutes. EEG assessment is important to identify malignant EEG patterns.
-
+{{< callout type="warning" >}}
+**Status myoclonus** describes continuous, generalized myoclonus lasting ≥ 30 minutes. EEG assessment is important to identify malignant EEG patterns.
+{{< /callout >}}
 
 ### Neurophysiology
 #### Somatosensory evoked potentials (SSEPs)

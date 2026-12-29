@@ -45,7 +45,9 @@ Tracheostomy is a method to access the trachea, bypassing upper airway structure
 - Severe respiratory compromise or high ventilatory requirements.
 - Hemodynamic instability.
 
-> ⚠️ Consider surgical tracheostomy when anatomical or procedural factors make percutaneous tracheostomy unsafe.
+{{< callout type="warning" >}}
+Consider surgical tracheostomy when anatomical or procedural factors make percutaneous tracheostomy unsafe.
+{{< /callout >}}
 
 ## Procedure
 ### Preparation

@@ -49,8 +49,9 @@ Tracheostomy should be considered in patients with **anticipated prolonged mecha
 ### Circulatory/Hemodynamics
 **High spinal cord injuries** (above T6) can result in **neurogenic shock**, i.e. loss of sympathetic vascular tone resulting in vasodilation, venous pooling, hypotension, and relative bradycardia. Hemodynamic management aims to **restore vascular tone and perfusion** to the spinal cord to reduce secondary neurological injury.
 
-> ⚠️ Exclude hemorrhagic shock before attributing hypotension to neurogenic shock.
-
+{{< callout type="warning" >}}
+Exclude hemorrhagic shock before attributing hypotension to neurogenic shock.
+{{< /callout >}}
 
 | Domain | Management |
 |---|---|
@@ -70,8 +71,9 @@ Definitive management of spinal injuries, including reduction, decompression, an
 | **Surgical decompression** | Relieve pressure on the spinal cord and nerve roots. | <ul><li>Indicated in selected patients with ongoing spinal cord compression.</li><li>Early decompression (within 24 hours of injury) is recommended where medically feasible to optimize neurological recovery.</li></ul> |
 | **Surgical stabilization** | Maintain mechanical stability and restrict pathological movement. | <ul><li>Indicated in mechanically unstable spinal injuries to prevent further neurological injury and facilitate rehabilitation.</li></ul> |
 
-> ⚠️ Corticosteroids are not used in the treatment of acute SCI in New Zealand.
-
+{{< callout type="warning" >}}
+Corticosteroids are not used in the treatment of acute SCI in New Zealand.
+{{< /callout >}}
 
 ## General Supportive Care
 Patients with acute SCI have **complex care needs** extending beyond neurological and cardiorespiratory management. A **coordinated multidisciplinary approach** is essential to minimize complications, optimize functional recovery, and facilitate early rehabilitation.

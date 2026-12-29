@@ -14,7 +14,9 @@ Spinal injury should be suspected in patients with:
 - **Clinical findings:** Midline spinal tenderness, deformity, or neurological deficits.
 - **Associated injuries:** Significant head injury, multisystem trauma, or fractures elsewhere in the spine. 
 
-> ⚠️ Altered consciousness, sedation, intoxication, and distracting injuries can limit clinical assessment and increase the risk of missed spinal injury.
+{{< callout type="warning" >}}
+Altered consciousness, sedation, intoxication, and distracting injuries can limit clinical assessment and increase the risk of missed spinal injury.
+{{< /callout >}}
 
 ## Spinal Precautions
 **'Spinal precautions'** aim to maintain appropriate spinal alignment and restrict unnecessary spinal movement until clearance is achieved. Particular care is required during transfers, repositioning, and airway interventions.
@@ -30,8 +32,9 @@ Utilize the **ISNCSCI form** (aka 'ASIA scale').
 
 ![ISNCSCI ASIA Scale](/images/special-populations/spinal-injury/isncsci_asia.png)
 
-
-> ⚠️ Document neurological findings before and after significant interventions or transfers where practicable.
+{{< callout type="warning" >}}
+Document neurological findings before and after significant interventions or transfers where practicable.
+{{< /callout >}}
 
 ## C-Spine Clearance
 ### Clinical Clearance

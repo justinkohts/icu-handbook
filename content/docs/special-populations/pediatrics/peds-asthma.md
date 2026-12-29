@@ -7,12 +7,14 @@ weight: 50
 ## Overview
 **Acute severe asthma** is characterized by airflow obstruction secondary to bronchospasm, airway inflammation, and mucus plugging. Progressive expiratory flow limitation may result in dynamic hyperinflation, respiratory muscle fatigue, and respiratory failure.
 
-> ⚠️ Consider alternative diagnoses, particularly in children < 2 years or those responding poorly to bronchodilator therapy:
-> - Bronchiolitis.
-> - Inhaled foreign body.
-> - Anaphylaxis.
-> - Pneumonia.
-> - Structural airway abnormalities.
+{{< callout type="warning" >}}
+Consider alternative diagnoses, particularly in children < 2 years or those responding poorly to bronchodilator therapy:
+- Bronchiolitis.
+- Inhaled foreign body.
+- Anaphylaxis.
+- Pneumonia.
+- Structural airway abnormalities.
+{{< /callout >}}
 
 ## Recognition of Asthma Severity
 The best measures of severity are general appearance, mental state, activity and work of breathing (respiratory rate, accessory muscle use, retractions). The [Pediatric Asthma Score (PAS)](https://www.mdcalc.com/calc/3935/pediatric-asthma-score-pas) may also be useful.
@@ -29,7 +31,9 @@ The best measures of severity are general appearance, mental state, activity and
   - IV bronchodilators (salbutamol, aminophylline) if the response is inadequate.
 - Reassess frequently escalate/de-escalate treatment appropriately.
 
-> ⚠️ Infants younger than 1 year should not receive intravenous bronchodilators without consultant discussion.
+{{< callout type="warning" >}}
+Infants younger than 1 year should not receive intravenous bronchodilators without consultant discussion.
+{{< /callout >}}
 
 ## Pharmacological Therapy
 ### Initial Therapy

@@ -11,8 +11,9 @@ After successful tracheal placement of ETT, document size and insertion depth at
 
 Confirm insertion depth with CXR, with **ETT tip 5 (± 2) cm above the carina** in a **neutral head position**.
 
-> ⚠️ **Neck flexion** moves the ETT **toward** the carina while **neck extension** moves the ETT **away** from the carina. The ETT tip can be displaced up to 2 cm by neck movement!
-
+{{< callout type="warning" >}}
+**Neck flexion** moves the ETT **toward** the carina while **neck extension** moves the ETT **away** from the carina. The ETT tip can be displaced up to 2 cm by neck movement!
+{{< /callout >}}
 
 ## ETT Securement
 ETTs can be secured by a number of means. 
@@ -31,7 +32,9 @@ The **ETT cuff provides a seal** to facilitate positive pressure ventilation and
 - Nursing staff assess the cuff pressure regularly using a cuff pressure manometer.
 - Use the minimum pressure required to achieve an adequate seal within the recommended range.
 
-> ⚠️ **Persistent air leakage ('cuff leak')** despite multiple inflations warrants further investigation. Review for cuff herniation above the cords, cuff damage, and malfunctioning pilot tube valve.
+{{< callout type="warning" >}}
+**Persistent air leakage ('cuff leak')** despite multiple inflations warrants further investigation. Review for cuff herniation above the cords, cuff damage, and malfunctioning pilot tube valve.
+{{< /callout >}}
 
 ## Airway Humidification
 The ETT bypasses the upper airway, impairing physiological warming and humidification of inspired gases. Inadequate humidification results in secretion thickening, impaired mucociliary clearance, and ETT obstruction.

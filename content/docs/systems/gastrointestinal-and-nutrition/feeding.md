@@ -21,7 +21,9 @@ Energy requirements vary with the severity and phase of critical illness. This c
   - **Early acute phase (days 1–3):** Hypocaloric feeding, ≤ 70% of estimated requirements.
   - **After day 3:** Progressively advance calorie delivery according to clinical recovery.
 
-> ⚠️ Account for non-nutritional calories, including propofol and IV dextrose. An infusion of Propofol 1% at 20 mL/h yields ~530 kcal per day, almost equivalent to a Big Mac!
+{{< callout type="warning" >}}
+Account for non-nutritional calories, including propofol and IV dextrose. An infusion of Propofol 1% at 20 mL/h yields ~530 kcal per day, almost equivalent to a Big Mac!
+{{< /callout >}}
 
 ### Protein Requirements
 Critical illness accelerates skeletal muscle proteolysis, while inflammation and anabolic resistance limit the ability of protein supplementation to prevent muscle wasting.

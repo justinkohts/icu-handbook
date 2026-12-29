@@ -49,9 +49,9 @@ Objective measurements **may** aid in clinical decision-making, e.g.:
   - PaO₂ < 75 mmHg on FiO₂ > 0.4
   - PaO₂:FiO₂ ratio <150
 
-
-> ⚠️ Do not delay intubation while waiting for arbitrary physiologic measurements if the patient is clinically deteriorating.
-
+{{< callout type="warning" >}}
+Do not delay intubation while waiting for arbitrary physiologic measurements if the patient is clinically deteriorating.
+{{< /callout >}}
 
 ## Ventilator Modes
 

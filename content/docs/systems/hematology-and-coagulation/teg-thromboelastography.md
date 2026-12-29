@@ -20,7 +20,9 @@ TEG is used to assess coagulopathy and guide targeted hemostatic therapy, partic
 - **Liver transplantation:** Intraoperative bleeding and coagulopathy.
 - **Other major bleeding:** Consider when conventional coagulation tests are insufficient to guide treatment.
 
-> ⚠️ TEG is not routinely indicated to predict bleeding risk, monitor anticoagulation, or risk assess thrombosis.
+{{< callout type="warning" >}}
+TEG is not routinely indicated to predict bleeding risk, monitor anticoagulation, or risk assess thrombosis.
+{{< /callout >}}
 
 ## How to Use
 

@@ -20,7 +20,9 @@ Stress ulcer prophylaxis (SUP) reduces clinically important upper gastrointestin
 - **Omeprazole** 40 mg PO/IV, once daily.
 - H2 histamine antagonists e.g. **Famotidine** 40 mg PO/IV, once daily, may be considered if PPIs contraindicated or not tolerated.
 
-> ⚠️ Enteral nutrition may reduce the risk of stress-related GI bleeding but does not replace pharmacological prophylaxis in high-risk patients.
+{{< callout type="warning" >}}
+Enteral nutrition may reduce the risk of stress-related GI bleeding but does not replace pharmacological prophylaxis in high-risk patients.
+{{< /callout >}}
 
 ## Discontinuation
 Review the indication for SUP daily, and discontinue once the relevant risk factors have resolved. Review and discontinue before ICU discharge unless an ongoing indication exists.

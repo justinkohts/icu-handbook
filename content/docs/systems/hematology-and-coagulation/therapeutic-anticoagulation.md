@@ -78,7 +78,9 @@ Consider IV UFH when:
 - **Initial infusion rate:**
   - ACS: 12 units/kg/h (max 1000 units/h).
   - VTE & others: 18 units/kg/h.
-> ⚠️ Obese patients (BMI ≥ 40 kg/m²) should be initially dosed according to **adjusted body weight**.
+{{< callout type="warning" >}}
+Obese patients (BMI ≥ 40 kg/m²) should be initially dosed according to **adjusted body weight**.
+{{< /callout >}}
 - **Target aPTT:**
   - Most indications → 60–100 seconds.
   - Post-thrombolysis → 50–70 seconds to reduce bleeding risk.

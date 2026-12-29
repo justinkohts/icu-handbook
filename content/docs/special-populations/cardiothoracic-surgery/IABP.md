@@ -22,8 +22,9 @@ Like all mechanical circulatory support devices, IABP is used as a bridge to rec
 - **Cardiac surgery:** difficulty separating from bypass, or low-output state after cardiac surgery.
 - Selected high risk MI and LV failure.
 
-> ⚠️ Not recommended routinely in acute MI related cardiogenic shock.
-
+{{< callout type="warning" >}}
+Not recommended routinely in acute MI related cardiogenic shock.
+{{< /callout >}}
 
 ## Contraindications / Cautions
 - **Cardiac disease:**
@@ -91,8 +92,9 @@ Broadly speaking, weaning involves:
 - Monitoring cardiac function, MAP, and end-organ perfusion after weaning.
 - Remove IABP if reduced support is tolerated.
 
-> ⚠️ Avoid prolonged pump interruption or low-frequency assistance, particularly without anticoagulation, because of the risk of balloon thrombosis.
-
+{{< callout type="warning" >}}
+Avoid prolonged pump interruption or low-frequency assistance, particularly without anticoagulation, because of the risk of balloon thrombosis.
+{{< /callout >}}
 
 ## Removal
 Removal is a vascular procedure as the large arterial hole needs planned hemostasis. It is performed by the team who inserted the IABP. Hemostasis may involve manual pressure for 30 minutes, a femoral compression system, or a vascular closure device.
@@ -118,7 +120,9 @@ Waveform abnormalities can be caused by **inappropriate timing**. Correct balloo
 - Escalate urgently if support cannot be restored. 
 - Optimize hemodynamic support with medical therapies, and arrange for pump replacement if required.
 
-> ⚠️ Prolonged interruption increases the risk of balloon thrombosis.
+{{< callout type="warning" >}}
+Prolonged interruption increases the risk of balloon thrombosis.
+{{< /callout >}}
 
 ### Blood in gas tubing
 Blood in the helium tubing suggests **balloon rupture**, risking helium embolism, balloon thrombosis, and entrapment. See this [case report](https://pubmed.ncbi.nlm.nih.gov/42130582/) for an example image of blood in gas tubing.
