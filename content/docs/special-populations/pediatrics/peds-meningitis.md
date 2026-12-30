@@ -11,9 +11,9 @@ weight: 90
 ## Etiology
 | Age | Common / important pathogens |
 |---|---|
-| Neonates (< 28 days) | <ul><li>Group B Streptococcus (GBS)</li><li>*E. coli* and other enteric gram-negative bacilli</li><li>*Listeria monocytogenes* (uncommon)</li><li>Herpes simplex virus (HSV)</li></ul> |
-| Young infants (28 days–3 months) | <ul><li>Overlap of neonatal and childhood pathogens.</li></ul> |
-| Older infants and children (> 3 months) | <ul><li>*Streptococcus pneumoniae*</li><li>*Neisseria meningitidis*</li><li>*Haemophilus influenzae* type b (Hib), particularly in unimmunized children</li></ul> |
+| **Neonates (< 28 days)** | <ul><li>Group B Streptococcus (GBS)</li><li>*E. coli* and other enteric gram-negative bacilli</li><li>*Listeria monocytogenes* (uncommon)</li><li>Herpes simplex virus (HSV)</li></ul> |
+| **Young infants (28 days–3 months)** | <ul><li>Overlap of neonatal and childhood pathogens.</li></ul> |
+| **Older infants and children (> 3 months)** | <ul><li>*Streptococcus pneumoniae*</li><li>*Neisseria meningitidis*</li><li>*Haemophilus influenzae* type b (Hib), particularly in unimmunized children</li></ul> |
 
 **Also consider:**
 - Other viral CNS infections e.g. enterovirus, parechovirus (especially in young infants), HSV, and varicella-zoster virus.

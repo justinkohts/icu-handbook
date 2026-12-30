@@ -31,14 +31,20 @@ Normal values do not exclude significant physiological compromise.
 
 ## Airway
 - Assess airway patency, airway obstruction, and ability to protect the airway.
-- Optimize airway positioning:
-  - Infants: neutral head position.
-  - Older children: head tilt and chin lift.
-  - Suspected cervical spine injury: jaw thrust.
-- Suction secretions and use oropharyngeal or nasopharyngeal airway adjuncts as indicated.
+- Optimize airway positioning in the sniffing position.
+- Head tilt chin lift or jaw thrust may aid ventilation.
+- Suction secretions and use oropharyngeal or nasopharyngeal airway adjuncts as required.
 
-### Laryngeal Mask Airway
+### Supraglottic Airways / Laryngeal Mask Airways (SGAs/LMAs)
+We stock the **Ambu Auragain SGAs**. They are also able to facilitate fiberoptic intubation in cases of difficult airways. Note that different brands of SGAs will have different size/weight ratings.
 
+| SGA size | Patient weight (kg) | Maximum intracuff volume (mL) | Maximum ETT size (mm) |
+|:---:|:---:|:---:|:---:|
+| **1** | 2–5 | 4 | 3.5 |
+| **1.5** | 5–10 | 7 | 4.0 |
+| **2** | 10–20 | 10 | 5.0 |
+| **2.5** | 20–30 | 14 | 5.5 |
+| **3** | 30–50 | 20 | 6.5 |
 
 
 ### Endotracheal Tubes
@@ -73,7 +79,8 @@ $$
 ## Breathing
 Assess for signs of respiratory distress: tachypnea, nasal flaring, grunting, tracheal tug, subcostal/intercostal/sternal retractions, head bobbing, paradoxical breathing.
 
-Administer supplemental O₂ therapy. 
+In cases of compromised respiratory function:
+- Administer supplemental O₂ therapy via nasal cannula or non-rebreather mask.
 - Consider HFNO, CPAP, or bilevel NIV. See [Respiratory Support](/docs/special-populations/pediatrics/peds-resp-support/).
 - Start bag-mask ventilation if spontaneous ventilation is inadequate.
 
