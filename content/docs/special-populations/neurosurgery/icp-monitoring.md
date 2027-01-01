@@ -31,7 +31,7 @@ weight: 20
 
 | Feature | External Ventricular Drain (EVD) | Intraparenchymal Monitor |
 |---|---|---|
-| | ![EVD](/images/special-populations/neurosurgery/EVD.png) | ![ICP monitor](/images/special-populations/neurosurgery/ICP_monitor.png) |
+| | ![EVD](/images/special-populations/neurosurgery/EVD.png) | ![ICP monitor](/images/special-populations/neurosurgery/intraparenchymal_monitor.png) |
 | **Measurement** | Ventricular CSF pressure. | Regional brain tissue pressure. |
 | **CSF drainage** | Yes. | No. |
 | **Re-zeroing** | Possible. | Not possible. |
