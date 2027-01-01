@@ -86,6 +86,12 @@ In cases of compromised respiratory function:
 
 ### Chest Drain / Intercostal Catheter
 
+[Teague et al.'s](https://pubmed.ncbi.nlm.nih.gov/31041843/) Rule of 4:
+- **Chest drain size (in Fr) = ETT size × 4**.
+- 4th (or 5th) intercostal space.
+- Advance tube until **last side hole** of chest drain is 4 cm deep.
+
+
 | Age group | Intercostal catheter size (Fr) |
 |:---:|:---:|
 | **Neonate** | 8–12 |

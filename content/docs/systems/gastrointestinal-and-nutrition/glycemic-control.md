@@ -7,7 +7,7 @@ weight: 20
 Stress hyperglycemia is common in critically ill patients, irrespective of preexisting diabetes. It results from increased hepatic glucose production and peripheral insulin resistance, mediated by stress hormones and inflammatory cytokines.
 
 ## Glucose Targets
-- **Target blood glucose:** 8–11 mmol/L.
+- **Target blood glucose:** 8–10 mmol/L.
 - Initiate variable rate insulin infusion if persistent blood glucose ≥ 10 mmol/L.
 - Routine intensive glucose control to 4–6 mmol/L is not recommended.
 
